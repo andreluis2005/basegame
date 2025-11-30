@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Base Gems — Jogo Demo (Base)</title>
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.9.0/dist/ethers.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Base Gems 🎲 (Demo)</h1>
+    <p>Jogo simples: conecte sua carteira (rede Base). Role o dado — se tirar 5 ou 6 você ganha uma "Base Gem" virtual.</p>
+
+    <section class="card">
+      <h2>Conectar Carteira</h2>
+      <div class="controls">
+        <button id="connectBtn">Conectar carteira</button>
+        <button id="switchBtn">Trocar para Base (8453)</button>
+      </div>
+      <div id="walletInfo" class="info">Carteira: —</div>
+      <pre id="balance" class="info">Saldo: —</pre>
+    </section>
+
+    <section class="card">
+      <h2>Jogo: Role o Dado</h2>
+      <div class="game">
+        <button id="rollBtn" disabled>Role o dado 🎲</button>
+        <div id="dice" class="dice">-</div>
+        <div id="result" class="result"></div>
+        <div id="gems" class="info">Gemas: 0</div>
+      </div>
+    </section>
+
+    <footer>
+      <small>Demo criada para rede Base (Coinbase). Não faz transações reais.</small>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
